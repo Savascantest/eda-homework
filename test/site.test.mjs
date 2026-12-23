@@ -6,13 +6,14 @@ test("lesson archive points to an existing dated lesson", async () => {
   const catalog = JSON.parse(await readFile("data/homeworks.json", "utf8"));
   assert.deepEqual(catalog.lessons, ["2026-12-22-relaxation-habits"]);
   const lesson = JSON.parse(await readFile(`data/homeworks/${catalog.lessons[0]}.json`, "utf8"));
-  assert.equal(lesson.level, "Intermediate");
-  assert.equal(lesson.writing.status, "pending");
+  assert.match(lesson.level, /Intermediate/);
+  assert.equal(lesson.notes.length, 4);
+  assert.equal(lesson.vocabulary.length, 20);
 });
 
 test("every answer has exactly one defensible stored answer", async () => {
   const lesson = JSON.parse(await readFile("data/homeworks/2026-12-22-relaxation-habits.json", "utf8"));
-  for (const question of [...lesson.practice, lesson.listening]) {
+  for (const question of [...lesson.practice, ...lesson.reading.questions]) {
     assert.ok(Number.isInteger(question.answer));
     assert.ok(question.answer >= 0 && question.answer < question.options.length);
   }

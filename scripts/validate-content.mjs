@@ -24,6 +24,8 @@ for (const [file, content] of contents) {
 }
 
 const lesson = JSON.parse(await readFile("data/homeworks/2026-12-22-relaxation-habits.json", "utf8"));
-if (lesson.writing.status !== "pending") throw new Error("Writing prompt must remain pending until its exact wording is available.");
-if (lesson.practice.some((question) => question.options.length < 2 || !question.feedback)) throw new Error("Every practice question needs options and feedback.");
-console.log(`Validated ${files.length} public files and ${lesson.practice.length} practice questions.`);
+const questions = [...lesson.practice, ...lesson.reading.questions];
+if (questions.some((question) => question.options.length < 2 || !question.feedback)) throw new Error("Every practice question needs options and feedback.");
+if (lesson.vocabulary.some((word) => !word.tr || !word.trMeaning || !word.trExample)) throw new Error("Every vocabulary card needs a Turkish side.");
+if (!lesson.listening.url.startsWith("https://")) throw new Error("The listening resource must use a secure external URL.");
+console.log(`Validated ${files.length} public files, ${lesson.vocabulary.length} vocabulary cards and ${questions.length} questions.`);

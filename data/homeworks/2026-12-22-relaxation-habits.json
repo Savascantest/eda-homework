@@ -2,46 +2,56 @@
   "id": "2026-12-22-relaxation-habits",
   "date": "2026-12-22",
   "title": "Relaxation & everyday habits",
-  "level": "Intermediate",
-  "summary": "Useful language for talking about relaxing routines, plus present-tense patterns for habits.",
-  "targets": [
-    "describe regular habits naturally",
-    "use practical relaxation vocabulary",
-    "notice details in a short listening"
+  "level": "B1 / B1+ · Intermediate",
+  "summary": "Practical language for describing how people relax and what they regularly do.",
+  "notes": [
+    {"label":"Topic","text":"Relaxation, lifestyle choices and everyday habits."},
+    {"label":"Vocabulary","text":"Words for comfort, awareness, techniques and lifestyle trends."},
+    {"label":"Grammar","text":"Present-tense expressions for routines and repeated behaviour: as a rule, tend to, be prone to and keep + -ing."},
+    {"label":"Skills","text":"Listening for preferences and speaking about habits naturally."}
   ],
-  "vocabulary": [
-    {"term": "cozy", "meaning": "warm, comfortable, and pleasantly relaxed", "example": "I make the living room cozy with a blanket and soft light."},
-    {"term": "relieve", "meaning": "to make pain, stress, or worry less strong", "example": "A short walk can relieve stress after a busy day."},
-    {"term": "awareness", "meaning": "knowledge or attention about something", "example": "Breathing slowly can improve your awareness of how you feel."},
-    {"term": "technique", "meaning": "a particular method of doing something", "example": "Her relaxation technique is to leave her phone in another room."},
-    {"term": "lifestyle trend", "meaning": "a popular way of living that is becoming common", "example": "Digital-free evenings are a growing lifestyle trend."}
+  "targets":["describe regular habits naturally","use practical relaxation vocabulary","notice familiar B1 listening"],
+  "vocabulary":[
+    {"term":"sit","meaning":"to rest on a chair or another surface","example":"I sit by the window with a book after dinner.","tr":"oturmak","trMeaning":"bir sandalyede veya başka bir yüzeyde oturmak","trExample":"Akşam yemeğinden sonra pencerenin yanında bir kitapla otururum."},
+    {"term":"embrace","meaning":"to accept or welcome an idea or way of life","example":"Many people embrace a slower routine at the weekend.","tr":"benimsemek","trMeaning":"bir fikri veya yaşam biçimini kabul etmek, kucaklamak","trExample":"Birçok insan hafta sonunda daha yavaş bir rutini benimser."},
+    {"term":"observe","meaning":"to watch or notice something carefully","example":"Try to observe how your body feels after a short walk.","tr":"gözlemlemek","trMeaning":"bir şeyi dikkatlice izlemek veya fark etmek","trExample":"Kısa bir yürüyüşten sonra vücudunun nasıl hissettiğini gözlemlemeye çalış."},
+    {"term":"relieve","meaning":"to make pain, stress or worry less strong","example":"A short walk can relieve stress after a busy day.","tr":"hafifletmek","trMeaning":"ağrıyı, stresi veya endişeyi daha az güçlü hâle getirmek","trExample":"Kısa bir yürüyüş yoğun bir günün ardından stresi hafifletebilir."},
+    {"term":"trend","meaning":"something that is becoming popular or common","example":"Phone-free evenings are a growing trend.","tr":"eğilim","trMeaning":"popülerleşen veya yaygınlaşan şey","trExample":"Telefonsuz akşamlar büyüyen bir eğilimdir."},
+    {"term":"key","meaning":"very important or essential","example":"A quiet space is key to her evening routine.","tr":"anahtar, çok önemli","trMeaning":"çok önemli veya gerekli","trExample":"Sakin bir alan, onun akşam rutini için çok önemlidir."},
+    {"term":"cozy","meaning":"warm, comfortable and pleasantly relaxed","example":"I make the living room cozy with a blanket and soft light.","tr":"sıcak ve rahat","trMeaning":"sıcak, rahat ve hoş bir şekilde dinlendirici","trExample":"Oturma odasını bir battaniye ve yumuşak ışıkla sıcak ve rahat yaparım."},
+    {"term":"coziness","meaning":"the feeling of being warm, comfortable and relaxed","example":"The candles add coziness to the room.","tr":"sıcaklık, rahatlık","trMeaning":"sıcak, rahat ve huzurlu olma hissi","trExample":"Mumlar odaya sıcaklık katar."},
+    {"term":"comfort","meaning":"a state of physical ease or calm","example":"Music gives him comfort after a difficult day.","tr":"rahatlık, huzur","trMeaning":"fiziksel rahatlık veya sakinlik durumu","trExample":"Müzik zor bir günün ardından ona huzur verir."},
+    {"term":"comforting","meaning":"making you feel less worried or upset","example":"Her voice is comforting when I feel anxious.","tr":"rahatlatıcı","trMeaning":"daha az endişeli veya üzgün hissettiren","trExample":"Endişeli hissettiğimde onun sesi rahatlatıcıdır."},
+    {"term":"awareness","meaning":"knowledge or attention about something","example":"Slow breathing can improve your awareness of how you feel.","tr":"farkındalık","trMeaning":"bir şey hakkında bilgi sahibi olma veya dikkat","trExample":"Yavaş nefes almak nasıl hissettiğine dair farkındalığını artırabilir."},
+    {"term":"be aware of","meaning":"to know or notice something","example":"Be aware of how much screen time you have before bed.","tr":"farkında olmak","trMeaning":"bir şeyi bilmek veya fark etmek","trExample":"Uyumadan önce ne kadar ekran süren olduğunun farkında ol."},
+    {"term":"be able to","meaning":"to have the ability or opportunity to do something","example":"I am able to relax when I plan my evening.","tr":"-ebilmek","trMeaning":"bir şeyi yapma becerisine veya fırsatına sahip olmak","trExample":"Akşamımı planladığımda rahatlayabiliyorum."},
+    {"term":"require","meaning":"to need something","example":"Good sleep requires a regular routine for many people.","tr":"gerektirmek","trMeaning":"bir şeye ihtiyaç duymak","trExample":"İyi uyku birçok insan için düzenli bir rutin gerektirir."},
+    {"term":"ingredient","meaning":"one important part of a situation or result","example":"Time alone is an important ingredient in her routine.","tr":"bileşen, unsur","trMeaning":"bir durumun veya sonucun önemli bir parçası","trExample":"Yalnız zaman geçirmek onun rutininin önemli bir unsurudur."},
+    {"term":"technique","meaning":"a particular method of doing something","example":"Her relaxation technique is to leave her phone in another room.","tr":"teknik, yöntem","trMeaning":"bir şeyi yapmanın belirli yolu","trExample":"Onun rahatlama tekniği telefonunu başka bir odada bırakmaktır."},
+    {"term":"relaxation","meaning":"the state of resting and becoming less tense","example":"Reading is a simple form of relaxation for me.","tr":"rahatlama","trMeaning":"dinlenme ve daha az gergin olma hâli","trExample":"Okumak benim için basit bir rahatlama şeklidir."},
+    {"term":"lifestyle","meaning":"the way a person or group lives","example":"Walking is part of her healthy lifestyle.","tr":"yaşam tarzı","trMeaning":"bir kişinin veya grubun yaşama biçimi","trExample":"Yürüyüş onun sağlıklı yaşam tarzının bir parçasıdır."},
+    {"term":"associate","meaning":"to connect one thing with another in your mind","example":"I associate this song with calm evenings at home.","tr":"ilişkilendirmek","trMeaning":"zihninde bir şeyi başka bir şeyle bağlamak","trExample":"Bu şarkıyı evdeki sakin akşamlarla ilişkilendiriyorum."},
+    {"term":"lifestyle trend","meaning":"a popular way of living that is becoming common","example":"Digital-free evenings are a growing lifestyle trend.","tr":"yaşam tarzı eğilimi","trMeaning":"yaygınlaşan popüler yaşam biçimi","trExample":"Dijitalsiz akşamlar büyüyen bir yaşam tarzı eğilimidir."}
   ],
-  "grammar": {
-    "title": "Talking about habits in the present",
-    "intro": "Use these expressions when you describe what people usually do. They help you sound more precise than repeating always or usually.",
-    "patterns": [
-      {"form": "As a rule, + subject + base verb", "use": "a general routine or normal pattern", "examples": ["As a rule, I read before bed.", "As a rule, people need quiet time after a demanding day."]},
-      {"form": "Subject + tend(s) to + base verb", "use": "something that happens often, but not every time", "examples": ["I tend to make tea when I feel tired.", "She tends to choose a quiet café at weekends."]},
-      {"form": "Subject + be prone to + noun / -ing", "use": "a repeated tendency, often for something less positive", "examples": ["He is prone to checking his phone too often.", "I am prone to worrying when I have too much work."]},
-      {"form": "Subject + keep(s) + -ing", "use": "an action that continues or happens repeatedly", "examples": ["She keeps listening to the same calming playlist.", "They keep meeting friends after work."]}
-    ],
-    "note": "Remember: tend to is followed by the base verb (tend to relax), while be prone to is followed by a noun or -ing form (prone to stress / prone to worrying)."
-  },
-  "listening": {
-    "script": "After work, Mina tends to take a twenty-minute walk near her home. She does not check messages during the walk because she wants a quiet break. As a rule, she makes tea when she gets back and reads for a few minutes. This simple routine helps her relieve stress before the evening.",
-    "question": "Why does Mina avoid checking messages during her walk?",
-    "options": ["She wants a quiet break.", "Her phone has no battery.", "She is waiting for a friend."],
-    "answer": 0,
-    "feedback": "Correct. The speaker says she wants a quiet break."
-  },
-  "practice": [
-    {"id": "habit-1", "prompt": "Choose the natural completion: “My brother ___ to listen to music while he cooks.”", "options": ["tends", "is prone", "keeps"], "answer": 0, "feedback": "Correct. We use “tends to + base verb” for a regular tendency: “tends to listen.”"},
-    {"id": "habit-2", "prompt": "Choose the correct phrase: “She is prone to ___ when she has too many plans.”", "options": ["feel stressed", "feeling stressed", "feels stressed"], "answer": 1, "feedback": "Correct. “Be prone to” is followed by a noun or an -ing form: “prone to feeling stressed.”"},
-    {"id": "habit-3", "prompt": "Which sentence describes a repeated action that continues?", "options": ["They keep talking about the same film.", "They tend to a film.", "They are prone to relax."], "answer": 0, "feedback": "Correct. “Keep + -ing” shows an action continuing or happening repeatedly."},
-    {"id": "habit-4", "prompt": "Choose the best sentence for a general routine.", "options": ["As a rule, I go to bed before eleven.", "As a rule, I am prone relax.", "As a rule, I keep to bed."], "answer": 0, "feedback": "Correct. “As a rule” introduces a normal routine, followed by a complete clause."}
+  "grammar":{"title":"Talking about habits in the present","intro":"These expressions help you describe what people normally do without repeating always or usually.","patterns":[
+    {"structure":[["As a rule,","signal"],["subject","subject"],["base verb","verb"],["rest of sentence","rest"]],"use":"a general routine or normal pattern","examples":["As a rule, I read before bed.","As a rule, people need quiet time after a demanding day."]},
+    {"structure":[["subject","subject"],["tend(s) to","signal"],["base verb","verb"],["rest of sentence","rest"]],"use":"something that happens often, but not every time","examples":["I tend to make tea when I feel tired.","She tends to choose a quiet café at weekends."]},
+    {"structure":[["subject","subject"],["be prone to","signal"],["noun / -ing","verb"],["rest of sentence","rest"]],"use":"a repeated tendency, often for something less positive","examples":["He is prone to checking his phone too often.","I am prone to worrying when I have too much work."]},
+    {"structure":[["subject","subject"],["keep(s)","signal"],["-ing verb","verb"],["rest of sentence","rest"]],"use":"an action that continues or happens repeatedly","examples":["She keeps listening to the same calming playlist.","They keep meeting friends after work."]}
+  ],"mistakes":["Use tend to + base verb: She tends to relax. Do not say She tends relaxing.","Use be prone to + noun or -ing: He is prone to stress / worrying. Do not say He is prone to worry.","With he, she and it, add -s: She tends to read; He keeps checking.","Do not use as a rule for one unusual event. It describes a normal pattern."],"dailyEnglish":["Tend to is natural when the habit is not 100% true: I tend to cook at home during the week.","Be prone to can sound slightly formal or negative. In friendly conversation, I often ... may be simpler.","Keep + -ing is useful when something continues: My phone keeps ringing.","Use as a rule at the beginning of a sentence to make a general statement clear."]},
+  "reading":{"title":"A quiet hour after work","text":"Elif works in a busy office, so she has created a simple routine for the end of the day. As a rule, she walks home instead of taking the bus. The walk is only fifteen minutes, but it helps her leave work behind. When she arrives home, she puts her phone in a drawer and makes a cup of tea. She tends to choose music without words because it feels more comforting than the news.\n\nElif is aware of one problem: when she has a difficult week, she is prone to checking work messages again and again. To change this habit, she keeps a small notebook near the door. If she remembers a task, she writes it down for tomorrow instead of opening her email. For Elif, this technique is a key ingredient in a calmer lifestyle. It does not solve every problem, but it gives her a cozy hour before dinner.","questions":[
+    {"id":"reading-1","kind":"True or false","prompt":"Elif usually takes the bus home from work.","options":["True","False"],"answer":1,"feedback":"False. As a rule, Elif walks home instead of taking the bus."},
+    {"id":"reading-2","kind":"True or false","prompt":"Elif prefers music without words in the evening.","options":["True","False"],"answer":0,"feedback":"True. She says it feels more comforting than the news."},
+    {"id":"reading-3","kind":"True or false","prompt":"Elif believes her routine solves every problem.","options":["True","False"],"answer":1,"feedback":"False. The text says it does not solve every problem."},
+    {"id":"reading-4","kind":"Multiple choice","prompt":"What does Elif do when she remembers a task after work?","options":["She writes it in a notebook.","She opens her work email.","She calls a colleague."],"answer":0,"feedback":"She writes the task down for tomorrow instead of opening her email."},
+    {"id":"reading-5","kind":"Multiple choice","prompt":"Why does Elif walk home?","options":["It helps her leave work behind.","The bus is too expensive.","She wants to buy tea."],"answer":0,"feedback":"The fifteen-minute walk helps her mentally leave work behind."}
+  ]},
+  "listening":{"title":"Action or Relaxation","provider":"ELLLO","level":"Intermediate B1","url":"https://www.elllo.org/english/Mixer051/T065-Vacation.htm","description":"Hear six speakers say whether they prefer adventure or relaxation on vacation. Notice useful ideas such as taking your mind off work and escaping everyday life."},
+  "practice":[
+    {"id":"grammar-1","prompt":"Choose the natural completion: “My brother ___ to listen to music while he cooks.”","options":["tends","is prone","keeps"],"answer":0,"feedback":"We use tends to + base verb for a regular tendency: tends to listen."},
+    {"id":"grammar-2","prompt":"Choose the correct phrase: “She is prone to ___ when she has too many plans.”","options":["feel stressed","feeling stressed","feels stressed"],"answer":1,"feedback":"Be prone to is followed by a noun or an -ing form: prone to feeling stressed."},
+    {"id":"grammar-3","prompt":"Which sentence describes a repeated action that continues?","options":["They keep talking about the same film.","They tend to a film.","They are prone to relax."],"answer":0,"feedback":"Keep + -ing shows an action continuing or happening repeatedly."},
+    {"id":"grammar-4","prompt":"Choose the best sentence for a general routine.","options":["As a rule, I go to bed before eleven.","As a rule, I am prone relax.","As a rule, I keep to bed."],"answer":0,"feedback":"As a rule introduces a normal routine, followed by a complete clause."}
   ],
-  "writing": {
-    "status": "pending",
-    "message": "Your teacher assigned a comparison writing task. The exact question will appear here once its original wording is available."
-  }
+  "writing":{"title":"A routine that helps you relax","prompt":"Write 130–160 words about a routine that helps you relax. Describe when and where you do it, explain why it is comforting, and use at least three phrases from this lesson: as a rule, tend to, be prone to, keep + -ing. Include at least four vocabulary items from the cards.","checklist":["I describe a regular habit, not only one day.","I use at least three target grammar patterns accurately.","I use four or more new vocabulary items in context.","I organise the writing into clear paragraphs."]}
 }

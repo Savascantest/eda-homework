@@ -1,87 +1,50 @@
 const lessonId = "2026-12-22-relaxation-habits";
 const storageKey = `english-practice:${lessonId}:complete`;
 const state = new Set(JSON.parse(localStorage.getItem(storageKey) || "[]"));
-
-const html = (strings, ...values) => strings.reduce((out, part, index) => out + part + (values[index] ?? ""), "");
+const totalQuestions = 9;
 const escape = (value) => String(value).replace(/[&<>\"]/g, (character) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[character]);
 
-function saveProgress() {
-  localStorage.setItem(storageKey, JSON.stringify([...state]));
-  const total = 5;
-  document.querySelector("#progress-label").textContent = `${state.size} of ${total} complete`;
-  document.querySelector("#progress-bar").style.width = `${(state.size / total) * 100}%`;
-}
+function saveProgress() { localStorage.setItem(storageKey, JSON.stringify([...state])); document.querySelector("#progress-label").textContent = `${state.size} of ${totalQuestions} correct`; document.querySelector("#progress-bar").style.width = `${(state.size / totalQuestions) * 100}%`; }
+function markComplete(id) { state.add(id); saveProgress(); }
 
-function markComplete(id) {
-  state.add(id);
-  saveProgress();
-}
-
-function createQuestion(question, completionId) {
-  const wrapper = document.createElement("div");
+function createQuestion(question) {
+  const wrapper = document.createElement("div"); let mistakes = 0;
   wrapper.className = "question-card";
-  wrapper.innerHTML = html`<p class="question-prompt">${escape(question.prompt || question.question)}</p><div class="answers">${question.options.map((option, index) => `<button type="button" class="answer" data-index="${index}">${escape(option)}</button>`).join("")}</div><p class="feedback" hidden></p>`;
-  const feedback = wrapper.querySelector(".feedback");
-  wrapper.querySelectorAll(".answer").forEach((button) => {
-    button.addEventListener("click", () => {
-      const correct = Number(button.dataset.index) === question.answer;
-      wrapper.querySelectorAll(".answer").forEach((answer) => { answer.disabled = true; });
-      button.classList.add(correct ? "correct" : "incorrect");
-      if (!correct) wrapper.querySelectorAll(".answer")[question.answer].classList.add("correct");
-      feedback.hidden = false;
-      feedback.textContent = correct ? question.feedback : `Not quite. ${question.feedback}`;
-      if (correct) markComplete(completionId);
-    });
-  });
+  wrapper.innerHTML = `${question.kind ? `<span class="question-kind">${escape(question.kind)}</span>` : ""}<p class="question-prompt">${escape(question.prompt)}</p><div class="answers">${question.options.map((option, index) => `<button type="button" class="answer" data-index="${index}">${escape(option)}</button>`).join("")}</div><p class="feedback" hidden></p>`;
+  const answers = [...wrapper.querySelectorAll(".answer")]; const feedback = wrapper.querySelector(".feedback");
+  answers.forEach((button) => button.addEventListener("click", () => {
+    const correct = Number(button.dataset.index) === question.answer;
+    if (correct) { answers.forEach((answer) => { answer.disabled = true; }); button.classList.add("correct"); feedback.hidden = false; feedback.textContent = `Correct. ${question.feedback}`; markComplete(question.id); return; }
+    mistakes += 1; button.disabled = true; button.classList.add("incorrect"); feedback.hidden = false;
+    if (mistakes >= 3) { answers.forEach((answer) => { answer.disabled = true; }); answers[question.answer].classList.add("correct"); feedback.textContent = `The correct answer is: ${question.options[question.answer]}. ${question.feedback}`; }
+    else feedback.textContent = `Try again. ${3 - mistakes} ${3 - mistakes === 1 ? "attempt" : "attempts"} left before the answer is shown.`;
+  }));
   return wrapper;
 }
 
-function attachListening(button, script) {
-  if (!("speechSynthesis" in window)) {
-    button.hidden = true;
-    return;
-  }
-  button.addEventListener("click", () => {
-    speechSynthesis.cancel();
-    const utterance = new SpeechSynthesisUtterance(script);
-    utterance.lang = "en-GB";
-    utterance.rate = 0.86;
-    speechSynthesis.speak(utterance);
-    button.textContent = "↻ Play again";
-  });
-}
+function switchArea(name) { document.querySelectorAll("[data-tab]").forEach((tab) => tab.classList.toggle("active", tab.dataset.tab === name)); document.querySelectorAll("[data-area]").forEach((area) => area.classList.toggle("active", area.dataset.area === name)); }
 
 function renderLesson(lesson) {
   const fragment = document.querySelector("#lesson-template").content.cloneNode(true);
   fragment.querySelector("[data-date]").textContent = new Date(`${lesson.date}T12:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
-  fragment.querySelector("[data-level]").textContent = lesson.level;
-  fragment.querySelector("[data-title]").textContent = lesson.title;
-  fragment.querySelector("[data-summary]").textContent = lesson.summary;
-  fragment.querySelector("[data-targets]").innerHTML = lesson.targets.map((target) => `<span>${escape(target)}</span>`).join("");
-  fragment.querySelector("[data-vocabulary]").innerHTML = lesson.vocabulary.map((word) => html`<article class="word"><h4>${escape(word.term)}</h4><p>${escape(word.meaning)}</p><small>“${escape(word.example)}”</small></article>`).join("");
-  fragment.querySelector("[data-grammar-title]").textContent = lesson.grammar.title;
-  fragment.querySelector("[data-grammar-intro]").textContent = lesson.grammar.intro;
-  fragment.querySelector("[data-patterns]").innerHTML = lesson.grammar.patterns.map((pattern) => html`<article class="pattern"><code>${escape(pattern.form)}</code><p>${escape(pattern.use)}</p><ul>${pattern.examples.map((example) => `<li>${escape(example)}</li>`).join("")}</ul></article>`).join("");
-  fragment.querySelector("[data-grammar-note]").textContent = lesson.grammar.note;
-  fragment.querySelector("[data-writing-message]").textContent = lesson.writing.message;
-  const listeningSlot = fragment.querySelector("[data-listening-question]");
-  listeningSlot.replaceWith(createQuestion(lesson.listening, "listening-question"));
-  const practiceSlot = fragment.querySelector("[data-practice]");
-  lesson.practice.forEach((question) => practiceSlot.append(createQuestion(question, question.id)));
-  document.querySelector("#lesson").append(fragment);
-  attachListening(document.querySelector("[data-listen]"), lesson.listening.script);
+  fragment.querySelector("[data-level]").textContent = lesson.level; fragment.querySelector("[data-title]").textContent = lesson.title; fragment.querySelector("[data-summary]").textContent = lesson.summary;
+  fragment.querySelector("[data-notes]").innerHTML = lesson.notes.map((note) => `<article class="note-card"><p class="eyebrow">${escape(note.label)}</p><p>${escape(note.text)}</p></article>`).join("");
+  fragment.querySelector("[data-vocabulary]").innerHTML = lesson.vocabulary.map((word, index) => `<button class="vocab-card" type="button" aria-pressed="false" data-card="${index}"><span class="card-face card-front"><strong>${escape(word.term)}</strong><span>${escape(word.meaning)}</span><small>“${escape(word.example)}”</small><em>Click for Turkish ↻</em></span><span class="card-face card-back"><strong>${escape(word.tr)}</strong><span>${escape(word.trMeaning)}</span><small>“${escape(word.trExample)}”</small><em>Click for English ↻</em></span></button>`).join("");
+  fragment.querySelector("[data-grammar-title]").textContent = lesson.grammar.title; fragment.querySelector("[data-grammar-intro]").textContent = lesson.grammar.intro;
+  fragment.querySelector("[data-patterns]").innerHTML = lesson.grammar.patterns.map((pattern) => `<article class="pattern"><div class="structure">${pattern.structure.map(([text, type]) => `<span class="${type}">${escape(text)}</span>`).join("")}</div><p>${escape(pattern.use)}</p><ul>${pattern.examples.map((example) => `<li>${escape(example)}</li>`).join("")}</ul></article>`).join("");
+  fragment.querySelector("[data-mistakes]").innerHTML = lesson.grammar.mistakes.map((item) => `<li>${escape(item)}</li>`).join(""); fragment.querySelector("[data-daily-english]").innerHTML = lesson.grammar.dailyEnglish.map((item) => `<li>${escape(item)}</li>`).join("");
+  fragment.querySelector("[data-reading-title]").textContent = lesson.reading.title; fragment.querySelector("[data-reading-text]").innerHTML = lesson.reading.text.split("\n\n").map((paragraph) => `<p>${escape(paragraph)}</p>`).join("");
+  fragment.querySelector("[data-listening-title]").textContent = lesson.listening.title; fragment.querySelector("[data-listening-description]").textContent = lesson.listening.description; fragment.querySelector("[data-listening-provider]").textContent = lesson.listening.provider; fragment.querySelector("[data-listening-level]").textContent = lesson.listening.level; fragment.querySelector("[data-listening-link]").href = lesson.listening.url;
+  fragment.querySelector("[data-writing-title]").textContent = lesson.writing.title; fragment.querySelector("[data-writing-prompt]").textContent = lesson.writing.prompt; fragment.querySelector("[data-writing-checklist]").innerHTML = lesson.writing.checklist.map((item) => `<li>${escape(item)}</li>`).join("");
+  lesson.practice.forEach((question) => fragment.querySelector("[data-practice]").append(createQuestion(question))); lesson.reading.questions.forEach((question) => fragment.querySelector("[data-reading-questions]").append(createQuestion(question)));
+  document.querySelector("#lesson").replaceChildren(fragment);
+  document.querySelectorAll("[data-tabs] .tab").forEach((tab) => tab.addEventListener("click", () => switchArea(tab.dataset.tab)));
+  document.querySelectorAll(".vocab-card").forEach((card) => card.addEventListener("click", () => { card.classList.toggle("flipped"); card.setAttribute("aria-pressed", String(card.classList.contains("flipped"))); }));
 }
 
 async function start() {
-  const [catalog, lesson] = await Promise.all([
-    fetch("data/homeworks.json").then((response) => response.json()),
-    fetch(`data/homeworks/${lessonId}.json`).then((response) => response.json())
-  ]);
-  document.querySelector("#lesson-list").innerHTML = catalog.lessons.map((id) => `<li class="active"><span>Current</span><strong>${id === lessonId ? "Relaxation & everyday habits" : escape(id)}</strong></li>`).join("");
-  renderLesson(lesson);
-  saveProgress();
+  const [catalog, lesson] = await Promise.all([fetch("data/homeworks.json").then((response) => response.json()), fetch(`data/homeworks/${lessonId}.json`).then((response) => response.json())]);
+  const select = document.querySelector("#lesson-select"); select.innerHTML = catalog.lessons.map((id) => `<option value="${escape(id)}" ${id === lessonId ? "selected" : ""}>${id === lessonId ? "22 Dec 2026 — Relaxation & everyday habits" : escape(id)}</option>`).join(""); select.addEventListener("change", () => { if (select.value !== lessonId) select.value = lessonId; });
+  renderLesson(lesson); saveProgress();
 }
-
-start().catch(() => {
-  document.querySelector("#lesson").innerHTML = "<p class=\"load-error\">This lesson could not be loaded. Please refresh and try again.</p>";
-});
+start().catch(() => { document.querySelector("#lesson").innerHTML = "<p class=\"load-error\">This lesson could not be loaded. Please refresh and try again.</p>"; });
