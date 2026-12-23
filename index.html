@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Practical English practice with clear grammar and useful vocabulary." />
+    <title>English Practice Studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono&family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <a class="brand" href="#top" aria-label="English Practice Studio home"><span class="brand-mark">E</span> English Practice Studio</a>
+        <div class="progress-wrap"><span id="progress-label">0 of 5 complete</span><div class="progress-track"><i id="progress-bar"></i></div></div>
+      </header>
+
+      <section class="hero" id="top">
+        <p class="eyebrow">Intermediate · weekly practice</p>
+        <h1>Small routines.<br /><em>Stronger English.</em></h1>
+        <p class="hero-copy">Build practical vocabulary, understand grammar clearly, and use both in real-life English.</p>
+        <a class="primary-button" href="#lesson">Start this lesson <span aria-hidden="true">↓</span></a>
+      </section>
+
+      <section class="archive" aria-labelledby="archive-title">
+        <div><p class="eyebrow">Lesson archive</p><h2 id="archive-title">Your practice path</h2></div>
+        <ol id="lesson-list" class="lesson-list" aria-label="Available lessons"></ol>
+      </section>
+
+      <article id="lesson" class="lesson" aria-live="polite"></article>
+    </main>
+    <template id="lesson-template">
+      <div class="lesson-intro">
+        <p class="eyebrow"><span data-date></span> · <span data-level></span></p>
+        <h2 data-title></h2><p data-summary></p>
+        <div class="targets" data-targets></div>
+      </div>
+      <section class="section-card vocabulary"><div class="section-heading"><p class="eyebrow">01 — useful vocabulary</p><h3>Words for a quieter day</h3></div><div class="word-grid" data-vocabulary></div></section>
+      <section class="section-card grammar"><div class="section-heading"><p class="eyebrow">02 — grammar in context</p><h3 data-grammar-title></h3><p data-grammar-intro></p></div><div class="pattern-list" data-patterns></div><aside class="grammar-note" data-grammar-note></aside></section>
+      <section class="section-card listening"><div class="section-heading"><p class="eyebrow">03 — listen & notice</p><h3>A short everyday routine</h3><p>Press play, listen once, then choose the best answer.</p></div><button class="audio-button" type="button" data-listen>▶ Play listening</button><div class="question-card" data-listening-question></div></section>
+      <section class="section-card practice"><div class="section-heading"><p class="eyebrow">04 — guided practice</p><h3>Use the language precisely</h3><p>Choose one answer. A short grammar note appears when you are right.</p></div><div class="question-stack" data-practice></div></section>
+      <section class="section-card writing"><div class="section-heading"><p class="eyebrow">05 — writing</p><h3>Teacher assignment</h3><p data-writing-message></p></div><span class="pending-badge">Exact question pending</span></section>
+    </template>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

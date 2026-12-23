@@ -1,0 +1,11 @@
+{
+  "name": "english-practice-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A privacy-safe static English practice site.",
+  "scripts": {
+    "test": "node --test",
+    "validate": "node scripts/validate-content.mjs",
+    "build": "npm run validate"
+  }
+}

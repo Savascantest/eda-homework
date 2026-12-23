@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-22-relaxation-habits",
+  "date": "2026-12-22",
+  "title": "Relaxation & everyday habits",
+  "level": "Intermediate",
+  "summary": "Useful language for talking about relaxing routines, plus present-tense patterns for habits.",
+  "targets": [
+    "describe regular habits naturally",
+    "use practical relaxation vocabulary",
+    "notice details in a short listening"
+  ],
+  "vocabulary": [
+    {"term": "cozy", "meaning": "warm, comfortable, and pleasantly relaxed", "example": "I make the living room cozy with a blanket and soft light."},
+    {"term": "relieve", "meaning": "to make pain, stress, or worry less strong", "example": "A short walk can relieve stress after a busy day."},
+    {"term": "awareness", "meaning": "knowledge or attention about something", "example": "Breathing slowly can improve your awareness of how you feel."},
+    {"term": "technique", "meaning": "a particular method of doing something", "example": "Her relaxation technique is to leave her phone in another room."},
+    {"term": "lifestyle trend", "meaning": "a popular way of living that is becoming common", "example": "Digital-free evenings are a growing lifestyle trend."}
+  ],
+  "grammar": {
+    "title": "Talking about habits in the present",
+    "intro": "Use these expressions when you describe what people usually do. They help you sound more precise than repeating always or usually.",
+    "patterns": [
+      {"form": "As a rule, + subject + base verb", "use": "a general routine or normal pattern", "examples": ["As a rule, I read before bed.", "As a rule, people need quiet time after a demanding day."]},
+      {"form": "Subject + tend(s) to + base verb", "use": "something that happens often, but not every time", "examples": ["I tend to make tea when I feel tired.", "She tends to choose a quiet café at weekends."]},
+      {"form": "Subject + be prone to + noun / -ing", "use": "a repeated tendency, often for something less positive", "examples": ["He is prone to checking his phone too often.", "I am prone to worrying when I have too much work."]},
+      {"form": "Subject + keep(s) + -ing", "use": "an action that continues or happens repeatedly", "examples": ["She keeps listening to the same calming playlist.", "They keep meeting friends after work."]}
+    ],
+    "note": "Remember: tend to is followed by the base verb (tend to relax), while be prone to is followed by a noun or -ing form (prone to stress / prone to worrying)."
+  },
+  "listening": {
+    "script": "After work, Mina tends to take a twenty-minute walk near her home. She does not check messages during the walk because she wants a quiet break. As a rule, she makes tea when she gets back and reads for a few minutes. This simple routine helps her relieve stress before the evening.",
+    "question": "Why does Mina avoid checking messages during her walk?",
+    "options": ["She wants a quiet break.", "Her phone has no battery.", "She is waiting for a friend."],
+    "answer": 0,
+    "feedback": "Correct. The speaker says she wants a quiet break."
+  },
+  "practice": [
+    {"id": "habit-1", "prompt": "Choose the natural completion: “My brother ___ to listen to music while he cooks.”", "options": ["tends", "is prone", "keeps"], "answer": 0, "feedback": "Correct. We use “tends to + base verb” for a regular tendency: “tends to listen.”"},
+    {"id": "habit-2", "prompt": "Choose the correct phrase: “She is prone to ___ when she has too many plans.”", "options": ["feel stressed", "feeling stressed", "feels stressed"], "answer": 1, "feedback": "Correct. “Be prone to” is followed by a noun or an -ing form: “prone to feeling stressed.”"},
+    {"id": "habit-3", "prompt": "Which sentence describes a repeated action that continues?", "options": ["They keep talking about the same film.", "They tend to a film.", "They are prone to relax."], "answer": 0, "feedback": "Correct. “Keep + -ing” shows an action continuing or happening repeatedly."},
+    {"id": "habit-4", "prompt": "Choose the best sentence for a general routine.", "options": ["As a rule, I go to bed before eleven.", "As a rule, I am prone relax.", "As a rule, I keep to bed."], "answer": 0, "feedback": "Correct. “As a rule” introduces a normal routine, followed by a complete clause."}
+  ],
+  "writing": {
+    "status": "pending",
+    "message": "Your teacher assigned a comparison writing task. The exact question will appear here once its original wording is available."
+  }
+}
