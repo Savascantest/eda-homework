@@ -27,8 +27,10 @@ function switchArea(name) { document.querySelectorAll("[data-tab]").forEach((tab
 function renderLesson(lesson) {
   const fragment = document.querySelector("#lesson-template").content.cloneNode(true);
   for (const [key, title] of [["dialogue", "Dialogue practice"], ["final", "Final test"]]) {
+    if (!Array.isArray(lesson[key]) || lesson[key].length === 0) continue;
     const tab = document.createElement("button"); tab.type = "button"; tab.className = "tab"; tab.dataset.tab = key; tab.textContent = title; fragment.querySelector("[data-tabs]").append(tab);
     const section = document.createElement("section"); section.className = "area"; section.dataset.area = key; section.innerHTML = `<div class="area-heading"><h3>${title}</h3></div><div class="question-stack"></div>`; fragment.append(section);
+    lesson[key].forEach((question) => section.querySelector(".question-stack").append(createQuestion(question)));
   }
   fragment.querySelector("[data-date]").textContent = new Date(`${lesson.date}T12:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
   fragment.querySelector("[data-level]").textContent = lesson.level; fragment.querySelector("[data-title]").textContent = lesson.title; fragment.querySelector("[data-summary]").textContent = lesson.summary;
@@ -41,11 +43,6 @@ function renderLesson(lesson) {
   fragment.querySelector("[data-listening-title]").textContent = lesson.listening.title; fragment.querySelector("[data-listening-description]").textContent = lesson.listening.description; fragment.querySelector("[data-listening-provider]").textContent = lesson.listening.provider; fragment.querySelector("[data-listening-level]").textContent = lesson.listening.level; fragment.querySelector("[data-listening-link]").href = lesson.listening.url;
   fragment.querySelector("[data-writing-title]").textContent = lesson.writing.title; fragment.querySelector("[data-writing-prompt]").textContent = lesson.writing.prompt; fragment.querySelector("[data-writing-checklist]").innerHTML = lesson.writing.checklist.map((item) => `<li>${escape(item)}</li>`).join("");
   lesson.practice.forEach((question) => fragment.querySelector("[data-practice]").append(createQuestion(question))); lesson.reading.questions.forEach((question) => fragment.querySelector("[data-reading-questions]").append(createQuestion(question)));
-  for (const [key, selector] of [["dialogue", "[data-dialogue]"], ["final", "[data-final]"]]) {
-    const area = fragment.querySelector(selector);
-    if (!lesson[key]) { area.hidden = true; fragment.querySelector(`[data-tab="${key}"]`).hidden = true; }
-    else lesson[key].forEach((question) => area.querySelector(".question-stack").append(createQuestion(question)));
-  }
   document.querySelector("#lesson").replaceChildren(fragment);
   document.querySelectorAll("[data-tabs] .tab").forEach((tab) => tab.addEventListener("click", () => switchArea(tab.dataset.tab)));
   document.querySelectorAll(".vocab-card").forEach((card) => card.addEventListener("click", () => { card.classList.toggle("flipped"); card.setAttribute("aria-pressed", String(card.classList.contains("flipped"))); }));
