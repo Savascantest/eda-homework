@@ -6,14 +6,15 @@ const files = [
   "styles.css",
   "README.md",
   "data/homeworks.json",
-  "data/homeworks/2026-12-22-relaxation-habits.json"
+  "data/homeworks/2026-12-22-relaxation-habits.json",
+  "data/homeworks/2026-12-25-work-life-balance.json"
 ];
 const forbidden = [
-  /AA63F989-7866-43B4-9D5D-F09EF21BEEDE/i,
   /Zoom kullanıcısı/i,
   /Savascan Turken/i,
   /meeting transcript/i,
-  /82668708478/
+  /\b[0-9a-f]{8}-(?:[0-9a-f]{4}-){3}[0-9a-f]{12}\b/i,
+  /(?<!\d)\d{11}(?!\d)/
 ];
 
 const contents = await Promise.all(files.map(async (file) => [file, await readFile(file, "utf8")]));

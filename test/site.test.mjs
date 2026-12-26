@@ -4,8 +4,9 @@ import { readFile } from "node:fs/promises";
 
 test("lesson archive points to an existing dated lesson", async () => {
   const catalog = JSON.parse(await readFile("data/homeworks.json", "utf8"));
-  assert.deepEqual(catalog.lessons, ["2026-12-22-relaxation-habits"]);
-  const lesson = JSON.parse(await readFile(`data/homeworks/${catalog.lessons[0]}.json`, "utf8"));
+  assert.ok(catalog.lessons.includes("2026-12-22-relaxation-habits"));
+  assert.ok(catalog.lessons.includes("2026-12-25-work-life-balance"));
+  const lesson = JSON.parse(await readFile("data/homeworks/2026-12-22-relaxation-habits.json", "utf8"));
   assert.match(lesson.level, /Intermediate/);
   assert.equal(lesson.notes.length, 4);
   assert.equal(lesson.vocabulary.length, 20);

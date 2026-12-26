@@ -1,7 +1,7 @@
-const lessonId = "2026-12-22-relaxation-habits";
-const storageKey = `english-practice:${lessonId}:complete`;
-const state = new Set(JSON.parse(localStorage.getItem(storageKey) || "[]"));
-const totalQuestions = 9;
+let lessonId = "2026-12-25-work-life-balance";
+let storageKey;
+let state;
+let totalQuestions;
 const escape = (value) => String(value).replace(/[&<>\"]/g, (character) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[character]);
 
 function saveProgress() { localStorage.setItem(storageKey, JSON.stringify([...state])); document.querySelector("#progress-label").textContent = `${state.size} of ${totalQuestions} correct`; document.querySelector("#progress-bar").style.width = `${(state.size / totalQuestions) * 100}%`; }
@@ -15,8 +15,8 @@ function createQuestion(question) {
   answers.forEach((button) => button.addEventListener("click", () => {
     const correct = Number(button.dataset.index) === question.answer;
     if (correct) { answers.forEach((answer) => { answer.disabled = true; }); button.classList.add("correct"); feedback.hidden = false; feedback.textContent = `Correct. ${question.feedback}`; markComplete(question.id); return; }
-    mistakes += 1; button.disabled = true; button.classList.add("incorrect"); feedback.hidden = false;
-    if (mistakes >= 3) { answers.forEach((answer) => { answer.disabled = true; }); answers[question.answer].classList.add("correct"); feedback.textContent = `The correct answer is: ${question.options[question.answer]}. ${question.feedback}`; }
+    mistakes += 1; button.classList.add("incorrect"); feedback.hidden = false;
+    if (mistakes >= 3) { answers.forEach((answer) => { answer.disabled = true; }); answers[question.answer].classList.add("correct"); feedback.textContent = `The correct answer is: ${question.options[question.answer]}.`; }
     else feedback.textContent = `Try again. ${3 - mistakes} ${3 - mistakes === 1 ? "attempt" : "attempts"} left before the answer is shown.`;
   }));
   return wrapper;
@@ -26,6 +26,10 @@ function switchArea(name) { document.querySelectorAll("[data-tab]").forEach((tab
 
 function renderLesson(lesson) {
   const fragment = document.querySelector("#lesson-template").content.cloneNode(true);
+  for (const [key, title] of [["dialogue", "Dialogue practice"], ["final", "Final test"]]) {
+    const tab = document.createElement("button"); tab.type = "button"; tab.className = "tab"; tab.dataset.tab = key; tab.textContent = title; fragment.querySelector("[data-tabs]").append(tab);
+    const section = document.createElement("section"); section.className = "area"; section.dataset.area = key; section.innerHTML = `<div class="area-heading"><h3>${title}</h3></div><div class="question-stack"></div>`; fragment.append(section);
+  }
   fragment.querySelector("[data-date]").textContent = new Date(`${lesson.date}T12:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
   fragment.querySelector("[data-level]").textContent = lesson.level; fragment.querySelector("[data-title]").textContent = lesson.title; fragment.querySelector("[data-summary]").textContent = lesson.summary;
   fragment.querySelector("[data-notes]").innerHTML = lesson.notes.map((note) => `<article class="note-card"><p class="eyebrow">${escape(note.label)}</p><p>${escape(note.text)}</p></article>`).join("");
@@ -37,14 +41,21 @@ function renderLesson(lesson) {
   fragment.querySelector("[data-listening-title]").textContent = lesson.listening.title; fragment.querySelector("[data-listening-description]").textContent = lesson.listening.description; fragment.querySelector("[data-listening-provider]").textContent = lesson.listening.provider; fragment.querySelector("[data-listening-level]").textContent = lesson.listening.level; fragment.querySelector("[data-listening-link]").href = lesson.listening.url;
   fragment.querySelector("[data-writing-title]").textContent = lesson.writing.title; fragment.querySelector("[data-writing-prompt]").textContent = lesson.writing.prompt; fragment.querySelector("[data-writing-checklist]").innerHTML = lesson.writing.checklist.map((item) => `<li>${escape(item)}</li>`).join("");
   lesson.practice.forEach((question) => fragment.querySelector("[data-practice]").append(createQuestion(question))); lesson.reading.questions.forEach((question) => fragment.querySelector("[data-reading-questions]").append(createQuestion(question)));
+  for (const [key, selector] of [["dialogue", "[data-dialogue]"], ["final", "[data-final]"]]) {
+    const area = fragment.querySelector(selector);
+    if (!lesson[key]) { area.hidden = true; fragment.querySelector(`[data-tab="${key}"]`).hidden = true; }
+    else lesson[key].forEach((question) => area.querySelector(".question-stack").append(createQuestion(question)));
+  }
   document.querySelector("#lesson").replaceChildren(fragment);
   document.querySelectorAll("[data-tabs] .tab").forEach((tab) => tab.addEventListener("click", () => switchArea(tab.dataset.tab)));
   document.querySelectorAll(".vocab-card").forEach((card) => card.addEventListener("click", () => { card.classList.toggle("flipped"); card.setAttribute("aria-pressed", String(card.classList.contains("flipped"))); }));
 }
 
 async function start() {
-  const [catalog, lesson] = await Promise.all([fetch("data/homeworks.json").then((response) => response.json()), fetch(`data/homeworks/${lessonId}.json`).then((response) => response.json())]);
-  const select = document.querySelector("#lesson-select"); select.innerHTML = catalog.lessons.map((id) => `<option value="${escape(id)}" ${id === lessonId ? "selected" : ""}>${id === lessonId ? "22 Dec 2026 — Relaxation & everyday habits" : escape(id)}</option>`).join(""); select.addEventListener("change", () => { if (select.value !== lessonId) select.value = lessonId; });
-  renderLesson(lesson); saveProgress();
+  const catalog = await fetch("data/homeworks.json").then((response) => response.json());
+  const select = document.querySelector("#lesson-select"); select.innerHTML = catalog.lessons.map((id) => `<option value="${escape(id)}">${escape(id)}</option>`).join("");
+  async function load(id) { const lesson = await fetch(`data/homeworks/${id}.json`).then((response) => response.json()); lessonId = id; storageKey = `english-practice:${id}:complete`; state = new Set(JSON.parse(localStorage.getItem(storageKey) || "[]")); totalQuestions = lesson.practice.length + lesson.reading.questions.length + (lesson.dialogue?.length || 0) + (lesson.final?.length || 0); select.value = id; renderLesson(lesson); saveProgress(); }
+  select.addEventListener("change", () => load(select.value));
+  await load(lessonId);
 }
 start().catch(() => { document.querySelector("#lesson").innerHTML = "<p class=\"load-error\">This lesson could not be loaded. Please refresh and try again.</p>"; });
