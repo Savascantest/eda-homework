@@ -1,0 +1,74 @@
+{
+ "grammarSections":[
+  {"title":"Present simple","pattern":0,"mistakes":["Use -s or -es with he, she and it: She works. After does, use the base verb: Does she work?"],"daily":["Use it for routines: I usually finish work at five.","Use do or does for questions: Do you take breaks?"],"questions":[
+   {"id":"g1","prompt":"My sister usually ___ work at six.","options":["finish","finishes","is finishing"],"answer":1,"feedback":"Present simple adds -es to finish with she."},
+   {"id":"ps2","prompt":"A: When does your shift start? B: It ___ at nine.","options":["start","starts","starting"],"answer":1,"feedback":"With it, use starts in the present simple."},
+   {"id":"ps3","prompt":"A: ___ you take a lunch break every day?","options":["Do","Does","Are"],"answer":0,"feedback":"Use do with you for a present-simple question."},
+   {"id":"ps4","prompt":"She doesn't ___ messages during dinner.","options":["checks","checked","check"],"answer":2,"feedback":"After doesn't, use the base verb."},
+   {"id":"ps5","prompt":"A: How often do you work from home? B: ___","options":["Yesterday.","Twice a week.","At the moment."],"answer":1,"feedback":"Twice a week describes a regular frequency."}
+  ]},
+  {"title":"Past simple","pattern":1,"mistakes":["Use V2 in a positive sentence; use the base form after did or didn't."],"daily":["Use it for finished times: I left early yesterday.","Verb groups: cut–cut–cut, put–put–put; buy–bought–bought, bring–brought–brought; write–wrote–written, speak–spoke–spoken."],"questions":[
+   {"id":"g2","prompt":"Did you ___ overtime yesterday?","options":["work","worked","working"],"answer":0,"feedback":"After did, use the base verb."},
+   {"id":"past2","prompt":"A: What time did you leave yesterday? B: I ___ at five.","options":["leave","left","have left"],"answer":1,"feedback":"Left is the past form of leave."},
+   {"id":"past3","prompt":"We ___ a break last afternoon because we were busy.","options":["didn't took","don't take","didn't take"],"answer":2,"feedback":"After didn't, use the base verb take."},
+   {"id":"past4","prompt":"A: Did she call the client? B: Yes, she ___.","options":["did","does","has"],"answer":0,"feedback":"Use did in a short answer to a past-simple question."},
+   {"id":"past5","prompt":"Last week I ___ a new plan for my day.","options":["make","made","have make"],"answer":1,"feedback":"Made is the past form of make."}
+  ]},
+  {"title":"Future simple","pattern":2,"mistakes":["Use the base form after will: I'll call, not I'll calls."],"daily":["Use will for a decision made as you speak: I'll answer the phone.","Use will for a prediction: I think tomorrow will be busy."],"questions":[
+   {"id":"g3","prompt":"I think I ___ a break after this call.","options":["take","took","will take"],"answer":2,"feedback":"Will + base verb expresses a future decision or prediction."},
+   {"id":"fut2","prompt":"A: The phone is ringing. B: I ___ it.","options":["answered","will answer","am answer"],"answer":1,"feedback":"Will answer expresses a decision made now."},
+   {"id":"fut3","prompt":"I don't think the meeting ___ long.","options":["will last","will lasts","lasted tomorrow"],"answer":0,"feedback":"Will is followed by the base verb last."},
+   {"id":"fut4","prompt":"A: Will you send the plan later? B: Yes, I ___.","options":["do","am","will"],"answer":2,"feedback":"Use will in a short answer to a will question."},
+   {"id":"fut5","prompt":"Don't worry, I ___ your message after lunch.","options":["reply yesterday","will reply to","replied tomorrow"],"answer":1,"feedback":"Will reply to is a natural future response."}
+  ]},
+  {"title":"Present continuous","pattern":3,"mistakes":["Use am, is or are before the -ing form: She is working."],"daily":["Use it for now: I'm taking a break.","Use it for a temporary arrangement: I'm working from home this week."],"questions":[
+   {"id":"g4","prompt":"I can't talk now; I ___ a report.","options":["write","am writing","wrote"],"answer":1,"feedback":"Am + -ing describes an action happening now."},
+   {"id":"pc2","prompt":"A: Where is Mia? B: She ___ lunch right now.","options":["is having","has yesterday","have"],"answer":0,"feedback":"Is having describes an action happening now."},
+   {"id":"pc3","prompt":"We ___ from home this week while the office is closed.","options":["work yesterday","are work","are working"],"answer":2,"feedback":"Are working describes a temporary situation."},
+   {"id":"pc4","prompt":"A: Are you working now? B: No, I ___.","options":["don't","'m not","didn't"],"answer":1,"feedback":"Use am not in this short answer."},
+   {"id":"pc5","prompt":"Please be quiet; the team ___ a call.","options":["is having","has yesterday","have tomorrow"],"answer":0,"feedback":"Is having expresses an activity in progress."}
+  ]},
+  {"title":"Present perfect","pattern":4,"mistakes":["Use have or has + V3. Choose past simple with a finished time such as yesterday."],"daily":["Use it for a result now: I've finished my report.","Use it for experience: Have you ever worked remotely?"],"questions":[
+   {"id":"g5","prompt":"I ___ the report already, so I can leave.","options":["have finished","finish yesterday","am finishing yesterday"],"answer":0,"feedback":"Have + past participle connects the completed result to now."},
+   {"id":"pp2","prompt":"She ___ the client, so the meeting can begin.","options":["has called","has call","called tomorrow"],"answer":0,"feedback":"Has + called connects the completed action to now."},
+   {"id":"pp3","prompt":"A: Have you ever worked from home? B: Yes, I ___.","options":["did yesterday","have","am"],"answer":1,"feedback":"Use have in a short answer to Have you ever...?"},
+   {"id":"pp4","prompt":"I haven't ___ the email yet.","options":["sent","send","sending"],"answer":0,"feedback":"Haven't is followed by the past participle sent."},
+   {"id":"pp5","prompt":"A: Is your report ready? B: Yes, I ___ it.","options":["have written","have wrote","write yesterday"],"answer":0,"feedback":"Written is the past participle of write."}
+  ]}
+ ],
+ "vocabularyPractice":[
+  {"id":"v1","kind":"Fill the blank","prompt":"Getting enough sleep is my main ___.","options":["priority","chore","trend"],"answer":0,"feedback":"A priority is something especially important."},
+  {"id":"v2","kind":"Fill the blank","prompt":"I had to work ___ to finish the report after my shift.","options":["overtime","awareness","cozy"],"answer":0,"feedback":"Work overtime means work beyond usual hours."},
+  {"id":"v3","kind":"Fill the blank","prompt":"Sharing chores helps us maintain a better ___.","options":["work-life balance","key","ingredient"],"answer":0,"feedback":"Work-life balance refers to the balance between work and personal life."},
+  {"id":"v4","kind":"Fill the blank","prompt":"Washing dishes is a household ___.","options":["chore","priority to","productive"],"answer":0,"feedback":"A chore is a routine task at home."},
+  {"id":"v5","kind":"Fill the blank","prompt":"Work can ___ even after you leave the office.","options":["occupy your mind","sleep your mind","pick your mind"],"answer":0,"feedback":"Occupy your mind means keep you thinking."},
+  {"id":"v6","kind":"Put the words in order","prompt":"Arrange the words to say you achieved a lot today.","options":["Today I was productive.","Today productive I was.","Was I today productive."],"answer":0,"feedback":"The natural order is subject + verb + adjective."},
+  {"id":"v7","kind":"Put the words in order","prompt":"Arrange the words to say you want to get better at planning.","options":["I want to improve my planning.","I improve to want my planning.","My planning want I to improve."],"answer":0,"feedback":"Want to is followed by the base verb improve."},
+  {"id":"v8","kind":"Put the words in order","prompt":"Arrange the words to suggest choosing one task.","options":["Pick one task first.","One pick first task.","First task one pick."],"answer":0,"feedback":"An instruction can begin with the base verb pick."},
+  {"id":"v9","kind":"Put the words in order","prompt":"Arrange the words to describe avoiding non-urgent messages.","options":["I ignore non-urgent messages at dinner.","I messages ignore dinner at non-urgent.","Ignore I at messages dinner."],"answer":0,"feedback":"Ignore comes before its object, non-urgent messages."},
+  {"id":"v10","kind":"Put the words in order","prompt":"Arrange the words to describe stopping late-night work.","options":["She cut out late-night work.","She out cut work late-night.","She cut late-night out works."],"answer":0,"feedback":"Cut out means stop doing something."},
+  {"id":"v11","kind":"True or false","prompt":"An improvement is a change that makes something better.","options":["True","False"],"answer":0,"feedback":"An improvement is a change for the better."},
+  {"id":"v12","kind":"True or false","prompt":"To track your time means to record how you spend it.","options":["False","True"],"answer":1,"feedback":"Tracking time means recording and following how it is spent."},
+  {"id":"v13","kind":"True or false","prompt":"To prioritize tasks means to decide which deserve attention first.","options":["True","False"],"answer":0,"feedback":"Prioritize means decide what comes first."},
+  {"id":"v14","kind":"True or false","prompt":"To sleep means to stay awake and work.","options":["True","False"],"answer":1,"feedback":"Sleep is a period of rest with your eyes closed."},
+  {"id":"v15","kind":"True or false","prompt":"Making rest a priority means treating it as important.","options":["True","False"],"answer":0,"feedback":"Making something a priority means treating it as important."},
+  {"id":"v16","kind":"Multiple choice","prompt":"A: How do you know when your break is over? B: I set a timer to ___.","options":["keep track of time","cut out time","pick sleep"],"answer":0,"feedback":"Keep track of time means stay aware of time passing."}
+ ],
+ "conversation":{"partner":"Alex","scenario":"Planning a calmer working week","turns":[
+  {"id":"d1","prompt":"You look busy. How do you decide what to do first?","options":["I prioritize the urgent tasks.","I ignored tomorrow.","I am prioritize chores."],"answer":0,"feedback":"Prioritize means decide what deserves attention first."},
+  {"id":"d2","prompt":"That makes sense. Are you free to talk now?","options":["Not yet. I wrote tomorrow.","Not yet. I'm writing a report, but I'll call when I finish.","Not yet. I have write a report."],"answer":1,"feedback":"I'm writing describes an action in progress now."},
+  {"id":"d3","prompt":"Of course. How did your new schedule go last week?","options":["It helps tomorrow.","It is help now.","It helped me leave on time."],"answer":2,"feedback":"Helped is past simple for a finished time last week."}
+ ]},
+ "moreConversations":[
+  {"partner":"Sam","scenario":"Looking back at last week","turns":[
+   {"id":"d4","prompt":"Did you work overtime last week?","options":["Yes, I worked late on Tuesday.","Yes, I work late tomorrow.","Yes, I have work last Tuesday."],"answer":0,"feedback":"Worked is past simple for a finished time."},
+   {"id":"d5","prompt":"What helped you finish your tasks?","options":["I choose priorities tomorrow.","I picked the urgent ones first.","I am picking yesterday."],"answer":1,"feedback":"Picked is the past form used for the finished week."},
+   {"id":"d6","prompt":"Did your new plan improve your evening?","options":["Yes, it is improve.","Yes, it improve yesterday.","Yes, I finished on time and had dinner at home."],"answer":2,"feedback":"Finished and had describe completed events."}
+  ]},
+  {"partner":"Maya","scenario":"Making plans for next week","turns":[
+   {"id":"d7","prompt":"How will you make more time for yourself next week?","options":["I worked late yesterday.","I'll finish work on time and take a walk.","I am finish work last week."],"answer":1,"feedback":"I'll finish expresses a future intention or decision."},
+   {"id":"d8","prompt":"That sounds good. What will you do with your phone?","options":["I'll leave it in another room during dinner.","I left it tomorrow.","I will leaving it yesterday."],"answer":0,"feedback":"Will is followed by the base verb leave."},
+   {"id":"d9","prompt":"Shall we compare our routines next Friday?","options":["Yes, I was compare yesterday.","Yes, I will compared it.","Yes, I'll tell you how it went."],"answer":2,"feedback":"I'll tell uses will with the base verb."}
+  ]}
+ ]
+}

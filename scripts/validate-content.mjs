@@ -7,7 +7,8 @@ const files = [
   "README.md",
   "data/homeworks.json",
   "data/homeworks/2026-12-22-relaxation-habits.json",
-  "data/homeworks/2026-12-25-work-life-balance.json"
+  "data/homeworks/2026-12-25-work-life-balance.json",
+  "data/homeworks/2026-12-25-practice.json"
 ];
 const forbidden = [
   /Zoom kullanıcısı/i,
@@ -30,3 +31,8 @@ if (questions.some((question) => question.options.length < 2 || !question.feedba
 if (lesson.vocabulary.some((word) => !word.tr || !word.trMeaning || !word.trExample)) throw new Error("Every vocabulary card needs a Turkish side.");
 if (!lesson.listening.url.startsWith("https://")) throw new Error("The listening resource must use a secure external URL.");
 console.log(`Validated ${files.length} public files, ${lesson.vocabulary.length} vocabulary cards and ${questions.length} questions.`);
+const practice = JSON.parse(await readFile("data/homeworks/2026-12-25-practice.json", "utf8"));
+const extra = [...practice.vocabularyPractice, ...practice.grammarSections.flatMap(group => group.questions), ...practice.conversation.turns, ...practice.moreConversations.flatMap(c => c.turns)];
+if (practice.grammarSections.length !== 5 || practice.grammarSections.some(group => group.questions.length !== 5)) throw new Error("Each tense requires five practice questions.");
+if (extra.some(q => !Number.isInteger(q.answer) || q.answer < 0 || q.answer >= q.options.length || !q.feedback)) throw new Error("Invalid practice answer or feedback.");
+if (new Set(extra.map(q => q.id)).size !== extra.length) throw new Error("Practice question IDs must be unique.");
