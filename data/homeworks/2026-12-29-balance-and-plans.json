@@ -1,0 +1,583 @@
+{
+  "id": "2026-12-29-balance-and-plans",
+  "date": "2026-12-29",
+  "title": "Balance, routines & plans",
+  "level": "B1 / B1+ · Intermediate",
+  "summary": "Compare present habits and current actions, discuss plans, and consider work-life balance.",
+  "notes": [
+    {
+      "label": "Topic",
+      "text": "Work-life balance and the four-burner model."
+    },
+    {
+      "label": "Grammar",
+      "text": "Present simple and present continuous; will, going to and present continuous for the future."
+    },
+    {
+      "label": "Vocabulary",
+      "text": "Useful words for priorities, change and gratitude."
+    },
+    {
+      "label": "Before next lesson",
+      "text": "Review present perfect independently: have / has + past participle, for experience or a result connected to now."
+    }
+  ],
+  "vocabulary": [
+    {
+      "term": "simultaneously",
+      "meaning": "at the same time",
+      "example": "We cannot do everything simultaneously.",
+      "tr": "aynı anda",
+      "trMeaning": "aynı zamanda",
+      "trExample": "Her şeyi aynı anda yapamayız."
+    },
+    {
+      "term": "balance",
+      "meaning": "a suitable arrangement of different needs",
+      "example": "I try to balance work and rest.",
+      "tr": "dengelemek",
+      "trMeaning": "farklı ihtiyaçları uygun şekilde düzenlemek",
+      "trExample": "İş ve dinlenmeyi dengelemeye çalışıyorum."
+    },
+    {
+      "term": "represent",
+      "meaning": "stand for or show something",
+      "example": "Each circle represents an area of life.",
+      "tr": "temsil etmek",
+      "trMeaning": "bir şeyi simgelemek veya göstermek",
+      "trExample": "Her daire yaşamın bir alanını temsil eder."
+    },
+    {
+      "term": "be able to",
+      "meaning": "have the ability or opportunity to do something",
+      "example": "I am able to take a break today.",
+      "tr": "-ebilmek",
+      "trMeaning": "bir şeyi yapabilme imkânına sahip olmak",
+      "trExample": "Bugün mola verebiliyorum."
+    },
+    {
+      "term": "associate",
+      "meaning": "connect ideas in your mind",
+      "example": "I associate evenings with rest.",
+      "tr": "ilişkilendirmek",
+      "trMeaning": "fikirleri zihinde bağlamak",
+      "trExample": "Akşamları dinlenmeyle ilişkilendiririm."
+    },
+    {
+      "term": "key ingredient",
+      "meaning": "an essential part of something",
+      "example": "Sleep is a key ingredient in my routine.",
+      "tr": "temel unsur",
+      "trMeaning": "bir şeyin gerekli parçası",
+      "trExample": "Uyku rutinimin temel unsurudur."
+    },
+    {
+      "term": "priority",
+      "meaning": "something especially important",
+      "example": "Health is a priority this week.",
+      "tr": "öncelik",
+      "trMeaning": "özellikle önemli olan şey",
+      "trExample": "Sağlık bu hafta bir öncelik."
+    },
+    {
+      "term": "become aware",
+      "meaning": "start to notice or understand",
+      "example": "She became aware of her habits.",
+      "tr": "farkına varmak",
+      "trMeaning": "fark etmeye veya anlamaya başlamak",
+      "trExample": "Alışkanlıklarının farkına vardı."
+    },
+    {
+      "term": "assist",
+      "meaning": "help someone",
+      "example": "Can you assist me with this task?",
+      "tr": "yardım etmek",
+      "trMeaning": "birine yardım etmek",
+      "trExample": "Bu işte bana yardım edebilir misin?"
+    },
+    {
+      "term": "precious",
+      "meaning": "very valuable or important",
+      "example": "Free time feels precious.",
+      "tr": "değerli",
+      "trMeaning": "çok değerli veya önemli",
+      "trExample": "Boş zaman değerli hissettiriyor."
+    },
+    {
+      "term": "gratitude",
+      "meaning": "a feeling of being thankful",
+      "example": "He expressed gratitude for the support.",
+      "tr": "minnettarlık",
+      "trMeaning": "teşekkür duyma hissi",
+      "trExample": "Destek için minnettarlığını ifade etti."
+    },
+    {
+      "term": "provide",
+      "meaning": "give something that is needed",
+      "example": "The schedule provides time to rest.",
+      "tr": "sağlamak",
+      "trMeaning": "ihtiyaç duyulan bir şeyi vermek",
+      "trExample": "Program dinlenmek için zaman sağlıyor."
+    },
+    {
+      "term": "adapt",
+      "meaning": "change to fit a new situation",
+      "example": "We adapt our plans when work gets busy.",
+      "tr": "uyum sağlamak",
+      "trMeaning": "yeni bir duruma göre değişmek",
+      "trExample": "İş yoğunlaştığında planlarımızı uyarlıyoruz."
+    },
+    {
+      "term": "inspired",
+      "meaning": "feeling encouraged to do something",
+      "example": "I felt inspired to try a new routine.",
+      "tr": "ilham almış",
+      "trMeaning": "bir şey yapmak için cesaretlenmiş",
+      "trExample": "Yeni bir rutin denemek için ilham aldım."
+    },
+    {
+      "term": "come across",
+      "meaning": "find something by chance",
+      "example": "I came across an interesting article.",
+      "tr": "rastlamak",
+      "trMeaning": "tesadüfen bir şey bulmak",
+      "trExample": "İlginç bir makaleye rastladım."
+    }
+  ],
+  "grammar": {
+    "title": "Routines and future plans",
+    "intro": "Compare the meaning as well as the form.",
+    "patterns": [
+      {
+        "structure": [
+          [
+            "subject",
+            "subject"
+          ],
+          [
+            "base verb / verb + s",
+            "verb"
+          ],
+          [
+            "or am / is / are + -ing",
+            "signal"
+          ]
+        ],
+        "use": "Use present simple for routines and present continuous for actions now or temporary situations.",
+        "examples": [
+          "I usually work at home, but I am working at the office this week.",
+          "She takes breaks regularly; she is taking one now."
+        ]
+      },
+      {
+        "structure": [
+          [
+            "subject",
+            "subject"
+          ],
+          [
+            "will / be going to / be + -ing",
+            "signal"
+          ],
+          [
+            "base verb or -ing",
+            "verb"
+          ]
+        ],
+        "use": "Use will for a decision now or a promise, going to for an intention or evidence-based prediction, and present continuous for an arrangement.",
+        "examples": [
+          "I will answer the phone.",
+          "We are going to rest; we are meeting friends on Saturday."
+        ]
+      }
+    ],
+    "mistakes": [],
+    "dailyEnglish": []
+  },
+  "reading": {
+    "title": "Four areas, one changing week",
+    "text": "A useful way to think about balance is to imagine four burners on a cooker. They represent family, friends, health and work. The idea encourages people to notice where their time and energy go. It is a model for reflection, not a rule that everyone must give each area equal time every day.\n\nNora usually works late, but she is trying a different schedule this week. She is leaving one evening free to meet a friend and is taking a short walk at lunch. Next Sunday she is going to review her choices. If a plan does not fit her life, she will adapt it. Small changes can help her become aware of what matters most.",
+    "questions": [
+      {
+        "id": "r1",
+        "prompt": "The four areas in the reading include health and work.",
+        "options": [
+          "False",
+          "True"
+        ],
+        "answer": 1,
+        "feedback": "The text names health and work among the four areas."
+      },
+      {
+        "id": "r2",
+        "prompt": "The model says every person must give each area equal time every day.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "feedback": "The text presents the model as a question, not a strict rule."
+      },
+      {
+        "id": "r3",
+        "prompt": "Nora is changing her schedule this week.",
+        "options": [
+          "False",
+          "True"
+        ],
+        "answer": 1,
+        "feedback": "She is trying a different schedule this week."
+      },
+      {
+        "id": "r4",
+        "prompt": "Why does Nora leave one evening free?",
+        "options": [
+          "To work overtime",
+          "To buy a cooker",
+          "To meet a friend"
+        ],
+        "answer": 2,
+        "feedback": "She leaves time to meet a friend."
+      },
+      {
+        "id": "r5",
+        "prompt": "What does Nora plan to do later?",
+        "options": [
+          "Ignore her health",
+          "Review her choices",
+          "Cancel all rest"
+        ],
+        "answer": 1,
+        "feedback": "She plans to review how her choices work."
+      }
+    ]
+  },
+  "listening": {
+    "title": "Making a decision",
+    "provider": "British Council LearnEnglish",
+    "level": "B1",
+    "url": "https://learnenglish.britishcouncil.org/free-resources/listening/b1/making-decision",
+    "description": "Listen to colleagues discuss a decision; notice how they explain choices and plans."
+  },
+  "writing": {
+    "title": "A more balanced week",
+    "prompt": "Write 130–160 words about how you balance two or more areas of life. Describe a usual routine, a temporary change and a plan for next week. Explain one priority and why it matters.",
+    "checklist": [
+      "Use present simple for a routine and present continuous for a current or temporary situation.",
+      "Include a future form and at least three new vocabulary items."
+    ]
+  },
+  "practice": [],
+  "dialogue": [
+    {
+      "id": "d1",
+      "prompt": "What do you usually do after work?",
+      "options": [
+        "I walking every day.",
+        "I usually go for a walk.",
+        "I am usually go yesterday."
+      ],
+      "answer": 1,
+      "feedback": "Present simple describes a routine."
+    },
+    {
+      "id": "d2",
+      "prompt": "Are you free this evening?",
+      "options": [
+        "Not yet; I am finishing a report.",
+        "I finishes a report now.",
+        "I finish yesterday now."
+      ],
+      "answer": 0,
+      "feedback": "Present continuous describes an action in progress."
+    },
+    {
+      "id": "d3",
+      "prompt": "Shall we meet on Saturday?",
+      "options": [
+        "Yes, I messaged tomorrow.",
+        "Yes, I will messaging later.",
+        "Yes, I will message you later."
+      ],
+      "answer": 2,
+      "feedback": "Will is followed by a base verb."
+    }
+  ],
+  "final": [
+    {
+      "id": "final-1",
+      "prompt": "Usually I ___ to work, but today I am taking the bus.",
+      "options": [
+        "drove",
+        "drive",
+        "am driving"
+      ],
+      "answer": 1,
+      "feedback": "Present simple describes a usual routine."
+    },
+    {
+      "id": "final-2",
+      "prompt": "Please be quiet; I ___ a client right now.",
+      "options": [
+        "call",
+        "am calling",
+        "called"
+      ],
+      "answer": 1,
+      "feedback": "Am calling describes an action happening now."
+    },
+    {
+      "id": "final-3",
+      "prompt": "She usually ___ lunch at home.",
+      "options": [
+        "is having",
+        "have",
+        "has"
+      ],
+      "answer": 2,
+      "feedback": "Use has with she for a routine."
+    },
+    {
+      "id": "final-4",
+      "prompt": "This week we ___ from home while the office is closed.",
+      "options": [
+        "works",
+        "work yesterday",
+        "are working"
+      ],
+      "answer": 2,
+      "feedback": "Present continuous can describe a temporary situation."
+    },
+    {
+      "id": "final-5",
+      "prompt": "A: Does he work on Fridays? B: Yes, he ___.",
+      "options": [
+        "is",
+        "does",
+        "do"
+      ],
+      "answer": 1,
+      "feedback": "Use does in a short answer to a does question."
+    },
+    {
+      "id": "final-6",
+      "prompt": "My phone normally ___ at nine, but today it is silent.",
+      "options": [
+        "is ring",
+        "ring",
+        "rings"
+      ],
+      "answer": 2,
+      "feedback": "Present simple uses rings with it."
+    },
+    {
+      "id": "final-7",
+      "prompt": "A: What are you doing now? B: I ___ a break.",
+      "options": [
+        "took yesterday",
+        "take usually",
+        "am taking"
+      ],
+      "answer": 2,
+      "feedback": "Am taking describes what is happening now."
+    },
+    {
+      "id": "final-8",
+      "prompt": "They do not usually ___ on Sundays.",
+      "options": [
+        "working",
+        "work",
+        "works"
+      ],
+      "answer": 1,
+      "feedback": "After do not, use the base verb."
+    },
+    {
+      "id": "final-9",
+      "prompt": "A: Is your colleague working today? B: No, she ___.",
+      "options": [
+        "is not",
+        "did not",
+        "does not"
+      ],
+      "answer": 0,
+      "feedback": "Use is not in a short answer to an is question."
+    },
+    {
+      "id": "final-10",
+      "prompt": "I often read at night; tonight I ___ a friend.",
+      "options": [
+        "visits",
+        "visit every day",
+        "am visiting"
+      ],
+      "answer": 2,
+      "feedback": "Present continuous describes the temporary activity tonight."
+    },
+    {
+      "id": "final-11",
+      "prompt": "The phone is ringing. I ___ it.",
+      "options": [
+        "answered yesterday",
+        "am answer",
+        "will answer"
+      ],
+      "answer": 2,
+      "feedback": "Will plus the base verb can express a decision made now."
+    },
+    {
+      "id": "final-12",
+      "prompt": "We have bought the paint; we ___ the room this weekend.",
+      "options": [
+        "will painted",
+        "are going to paint",
+        "painted yesterday"
+      ],
+      "answer": 1,
+      "feedback": "Going to can express an existing intention."
+    },
+    {
+      "id": "final-13",
+      "prompt": "We have an appointment: I ___ the dentist at three tomorrow.",
+      "options": [
+        "am seeing",
+        "saw yesterday",
+        "see last week"
+      ],
+      "answer": 0,
+      "feedback": "Present continuous can describe an arranged future appointment."
+    },
+    {
+      "id": "final-14",
+      "prompt": "Look at those dark clouds! It ___ rain.",
+      "options": [
+        "did",
+        "is going",
+        "is going to"
+      ],
+      "answer": 2,
+      "feedback": "Going to can express a prediction based on visible evidence."
+    },
+    {
+      "id": "final-15",
+      "prompt": "I promise I ___ you after the meeting.",
+      "options": [
+        "am call",
+        "will call",
+        "called yesterday"
+      ],
+      "answer": 1,
+      "feedback": "Will plus a base verb can express a promise."
+    },
+    {
+      "id": "final-16",
+      "prompt": "A: Will you help? B: Yes, I ___.",
+      "options": [
+        "will",
+        "am",
+        "do"
+      ],
+      "answer": 0,
+      "feedback": "Use will in a short answer to a will question."
+    },
+    {
+      "id": "final-17",
+      "prompt": "She is going to ___ a course next month.",
+      "options": [
+        "starts",
+        "starting",
+        "start"
+      ],
+      "answer": 2,
+      "feedback": "Going to is followed by the base verb."
+    },
+    {
+      "id": "final-18",
+      "prompt": "A: What is arranged for Friday? B: We ___ our manager at ten.",
+      "options": [
+        "meets last week",
+        "are meeting",
+        "met yesterday"
+      ],
+      "answer": 1,
+      "feedback": "Present continuous can express a fixed arrangement."
+    },
+    {
+      "id": "final-19",
+      "prompt": "I think the meeting ___ short.",
+      "options": [
+        "will be",
+        "will is",
+        "was tomorrow"
+      ],
+      "answer": 0,
+      "feedback": "Will is followed by the base form be."
+    },
+    {
+      "id": "final-20",
+      "prompt": "A: You need a hand. B: Thanks! A: I ___ the bags.",
+      "options": [
+        "carried tomorrow",
+        "am carry",
+        "will carry"
+      ],
+      "answer": 2,
+      "feedback": "Will carry expresses a decision made while speaking."
+    },
+    {
+      "id": "final-21",
+      "prompt": "A: What matters most this week? B: Rest is my ___.",
+      "options": [
+        "simultaneously",
+        "priority",
+        "ingrediented"
+      ],
+      "answer": 1,
+      "feedback": "A priority is something especially important."
+    },
+    {
+      "id": "final-22",
+      "prompt": "The four circles each ___ an area of life.",
+      "options": [
+        "represent",
+        "assistly",
+        "gratitude"
+      ],
+      "answer": 0,
+      "feedback": "Represent means stand for."
+    },
+    {
+      "id": "final-23",
+      "prompt": "I ___ an interesting article by chance.",
+      "options": [
+        "became across",
+        "provided across",
+        "came across"
+      ],
+      "answer": 2,
+      "feedback": "Come across can mean find by chance."
+    },
+    {
+      "id": "final-24",
+      "prompt": "We can ___ the plan when circumstances change.",
+      "options": [
+        "simultaneously",
+        "adapt",
+        "precious"
+      ],
+      "answer": 1,
+      "feedback": "Adapt means change to suit a new situation."
+    },
+    {
+      "id": "final-25",
+      "prompt": "She thanked her colleague and expressed ___.",
+      "options": [
+        "gratitude",
+        "balance it",
+        "represent"
+      ],
+      "answer": 0,
+      "feedback": "Gratitude is a feeling of thankfulness."
+    }
+  ]
+}

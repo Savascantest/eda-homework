@@ -8,7 +8,9 @@ const files = [
   "data/homeworks.json",
   "data/homeworks/2026-12-22-relaxation-habits.json",
   "data/homeworks/2026-12-25-work-life-balance.json",
-  "data/homeworks/2026-12-25-practice.json"
+  "data/homeworks/2026-12-25-practice.json",
+  "data/homeworks/2026-12-29-balance-and-plans.json",
+  "data/homeworks/2026-12-29-practice.json"
 ];
 const forbidden = [
   /Zoom kullanıcısı/i,
@@ -36,3 +38,9 @@ const extra = [...practice.vocabularyPractice, ...practice.grammarSections.flatM
 if (practice.grammarSections.length !== 5 || practice.grammarSections.some(group => group.questions.length !== 5)) throw new Error("Each tense requires five practice questions.");
 if (extra.some(q => !Number.isInteger(q.answer) || q.answer < 0 || q.answer >= q.options.length || !q.feedback)) throw new Error("Invalid practice answer or feedback.");
 if (new Set(extra.map(q => q.id)).size !== extra.length) throw new Error("Practice question IDs must be unique.");
+const latest = JSON.parse(await readFile("data/homeworks/2026-12-29-balance-and-plans.json", "utf8"));
+const latestPractice = JSON.parse(await readFile("data/homeworks/2026-12-29-practice.json", "utf8"));
+const latestQuestions = [...latest.reading.questions, ...latest.final, ...latestPractice.grammarSections.flatMap(g => g.questions), ...latestPractice.conversation.turns];
+if (latest.final.length !== 25 || latestPractice.grammarSections.length !== 2 || latestPractice.grammarSections.some(g => g.questions.length !== 10)) throw new Error("29 December question counts are incorrect.");
+if (latestQuestions.some(q => !Number.isInteger(q.answer) || q.answer < 0 || q.answer >= q.options.length || !q.feedback)) throw new Error("Invalid 29 December answer or feedback.");
+if (new Set(latestQuestions.map(q => q.id)).size !== latestQuestions.length) throw new Error("29 December question IDs must be unique.");

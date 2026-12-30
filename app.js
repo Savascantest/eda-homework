@@ -1,4 +1,4 @@
-let lessonId = "2026-12-25-work-life-balance";
+let lessonId = "2026-12-29-balance-and-plans";
 let storageKey;
 let state;
 let totalQuestions;
@@ -97,7 +97,7 @@ function renderLesson(lesson) {
 async function start() {
   const catalog = await fetch("data/homeworks.json").then((response) => response.json());
   const select = document.querySelector("#lesson-select"); select.innerHTML = catalog.lessons.map((id) => `<option value="${escape(id)}">${escape(id)}</option>`).join("");
-  async function load(id) { const lesson = await fetch(`data/homeworks/${id}.json`).then((response) => response.json()); if (id === "2026-12-25-work-life-balance") { const response = await fetch(`data/homeworks/2026-12-25-practice.json`); if (!response.ok) throw new Error("Practice could not be loaded"); lesson.enhancements = await response.json(); } lessonId = id; storageKey = `english-practice:${id}:complete`; state = new Set(JSON.parse(localStorage.getItem(storageKey) || "[]")); totalQuestions = (lesson.enhancements?.grammarSections?.reduce((sum,g) => sum + g.questions.length, 0) ?? lesson.practice.length) + (lesson.enhancements?.vocabularyPractice?.length || 0) + lesson.reading.questions.length + (lesson.enhancements?.conversation ? lesson.enhancements.conversation.turns.length + (lesson.enhancements.moreConversations || []).reduce((sum,c) => sum + c.turns.length, 0) : (lesson.dialogue?.length || 0)) + (lesson.final?.length || 0); select.value = id; renderLesson(lesson); saveProgress(); }
+  async function load(id) { const lesson = await fetch(`data/homeworks/${id}.json`).then((response) => response.json()); if (id === "2026-12-25-work-life-balance" || id === "2026-12-29-balance-and-plans") { const response = await fetch(`data/homeworks/${id === "2026-12-25-work-life-balance" ? "2026-12-25" : "2026-12-29"}-practice.json`); if (!response.ok) throw new Error("Practice could not be loaded"); lesson.enhancements = await response.json(); } lessonId = id; storageKey = `english-practice:${id}:complete`; state = new Set(JSON.parse(localStorage.getItem(storageKey) || "[]")); totalQuestions = (lesson.enhancements?.grammarSections?.reduce((sum,g) => sum + g.questions.length, 0) ?? lesson.practice.length) + (lesson.enhancements?.vocabularyPractice?.length || 0) + lesson.reading.questions.length + (lesson.enhancements?.conversation ? lesson.enhancements.conversation.turns.length + (lesson.enhancements.moreConversations || []).reduce((sum,c) => sum + c.turns.length, 0) : (lesson.dialogue?.length || 0)) + (lesson.final?.length || 0); select.value = id; renderLesson(lesson); saveProgress(); }
   select.addEventListener("change", () => load(select.value));
   await load(lessonId);
 }

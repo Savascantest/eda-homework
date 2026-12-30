@@ -1,0 +1,289 @@
+{
+  "grammarSections": [
+    {
+      "title": "Present simple vs present continuous",
+      "pattern": 0,
+      "mistakes": [
+        "Use am, is or are with the -ing form; use the base verb after do or does."
+      ],
+      "daily": [
+        "I usually walk, but today I am taking the bus."
+      ],
+      "questions": [
+        {
+          "id": "p1",
+          "prompt": "Usually I ___ to work, but today I am taking the bus.",
+          "options": [
+            "drove",
+            "drive",
+            "am driving"
+          ],
+          "answer": 1,
+          "feedback": "Present simple describes a usual routine."
+        },
+        {
+          "id": "p2",
+          "prompt": "Please be quiet; I ___ a client right now.",
+          "options": [
+            "call",
+            "am calling",
+            "called"
+          ],
+          "answer": 1,
+          "feedback": "Am calling describes an action happening now."
+        },
+        {
+          "id": "p3",
+          "prompt": "She usually ___ lunch at home.",
+          "options": [
+            "is having",
+            "have",
+            "has"
+          ],
+          "answer": 2,
+          "feedback": "Use has with she for a routine."
+        },
+        {
+          "id": "p4",
+          "prompt": "This week we ___ from home while the office is closed.",
+          "options": [
+            "works",
+            "work yesterday",
+            "are working"
+          ],
+          "answer": 2,
+          "feedback": "Present continuous can describe a temporary situation."
+        },
+        {
+          "id": "p5",
+          "prompt": "A: Does he work on Fridays? B: Yes, he ___.",
+          "options": [
+            "is",
+            "does",
+            "do"
+          ],
+          "answer": 1,
+          "feedback": "Use does in a short answer to a does question."
+        },
+        {
+          "id": "p6",
+          "prompt": "My phone normally ___ at nine, but today it is silent.",
+          "options": [
+            "is ring",
+            "ring",
+            "rings"
+          ],
+          "answer": 2,
+          "feedback": "Present simple uses rings with it."
+        },
+        {
+          "id": "p7",
+          "prompt": "A: What are you doing now? B: I ___ a break.",
+          "options": [
+            "took yesterday",
+            "take usually",
+            "am taking"
+          ],
+          "answer": 2,
+          "feedback": "Am taking describes what is happening now."
+        },
+        {
+          "id": "p8",
+          "prompt": "They do not usually ___ on Sundays.",
+          "options": [
+            "working",
+            "work",
+            "works"
+          ],
+          "answer": 1,
+          "feedback": "After do not, use the base verb."
+        },
+        {
+          "id": "p9",
+          "prompt": "A: Is your colleague working today? B: No, she ___.",
+          "options": [
+            "is not",
+            "did not",
+            "does not"
+          ],
+          "answer": 0,
+          "feedback": "Use is not in a short answer to an is question."
+        },
+        {
+          "id": "p10",
+          "prompt": "I often read at night; tonight I ___ a friend.",
+          "options": [
+            "visits",
+            "visit every day",
+            "am visiting"
+          ],
+          "answer": 2,
+          "feedback": "Present continuous describes the temporary activity tonight."
+        }
+      ]
+    },
+    {
+      "title": "Future forms",
+      "pattern": 1,
+      "mistakes": [
+        "Use the base verb after will and going to."
+      ],
+      "daily": [
+        "I will answer the phone. We are meeting at six."
+      ],
+      "questions": [
+        {
+          "id": "u1",
+          "prompt": "The phone is ringing. I ___ it.",
+          "options": [
+            "answered yesterday",
+            "am answer",
+            "will answer"
+          ],
+          "answer": 2,
+          "feedback": "Will plus the base verb can express a decision made now."
+        },
+        {
+          "id": "u2",
+          "prompt": "We have bought the paint; we ___ the room this weekend.",
+          "options": [
+            "will painted",
+            "are going to paint",
+            "painted yesterday"
+          ],
+          "answer": 1,
+          "feedback": "Going to can express an existing intention."
+        },
+        {
+          "id": "u3",
+          "prompt": "We have an appointment: I ___ the dentist at three tomorrow.",
+          "options": [
+            "am seeing",
+            "saw yesterday",
+            "see last week"
+          ],
+          "answer": 0,
+          "feedback": "Present continuous can describe an arranged future appointment."
+        },
+        {
+          "id": "u4",
+          "prompt": "Look at those dark clouds! It ___ rain.",
+          "options": [
+            "did",
+            "is going",
+            "is going to"
+          ],
+          "answer": 2,
+          "feedback": "Going to can express a prediction based on visible evidence."
+        },
+        {
+          "id": "u5",
+          "prompt": "I promise I ___ you after the meeting.",
+          "options": [
+            "am call",
+            "will call",
+            "called yesterday"
+          ],
+          "answer": 1,
+          "feedback": "Will plus a base verb can express a promise."
+        },
+        {
+          "id": "u6",
+          "prompt": "A: Will you help? B: Yes, I ___.",
+          "options": [
+            "will",
+            "am",
+            "do"
+          ],
+          "answer": 0,
+          "feedback": "Use will in a short answer to a will question."
+        },
+        {
+          "id": "u7",
+          "prompt": "She is going to ___ a course next month.",
+          "options": [
+            "starts",
+            "starting",
+            "start"
+          ],
+          "answer": 2,
+          "feedback": "Going to is followed by the base verb."
+        },
+        {
+          "id": "u8",
+          "prompt": "A: What is arranged for Friday? B: We ___ our manager at ten.",
+          "options": [
+            "meets last week",
+            "are meeting",
+            "met yesterday"
+          ],
+          "answer": 1,
+          "feedback": "Present continuous can express a fixed arrangement."
+        },
+        {
+          "id": "u9",
+          "prompt": "I think the meeting ___ short.",
+          "options": [
+            "will be",
+            "will is",
+            "was tomorrow"
+          ],
+          "answer": 0,
+          "feedback": "Will is followed by the base form be."
+        },
+        {
+          "id": "u10",
+          "prompt": "A: You need a hand. B: Thanks! A: I ___ the bags.",
+          "options": [
+            "carried tomorrow",
+            "am carry",
+            "will carry"
+          ],
+          "answer": 2,
+          "feedback": "Will carry expresses a decision made while speaking."
+        }
+      ]
+    }
+  ],
+  "vocabularyPractice": [],
+  "conversation": {
+    "partner": "Alex",
+    "scenario": "Making space for a friend",
+    "turns": [
+      {
+        "id": "d1",
+        "prompt": "What do you usually do after work?",
+        "options": [
+          "I walking every day.",
+          "I usually go for a walk.",
+          "I am usually go yesterday."
+        ],
+        "answer": 1,
+        "feedback": "Present simple describes a routine."
+      },
+      {
+        "id": "d2",
+        "prompt": "Are you free this evening?",
+        "options": [
+          "Not yet; I am finishing a report.",
+          "I finishes a report now.",
+          "I finish yesterday now."
+        ],
+        "answer": 0,
+        "feedback": "Present continuous describes an action in progress."
+      },
+      {
+        "id": "d3",
+        "prompt": "Shall we meet on Saturday?",
+        "options": [
+          "Yes, I messaged tomorrow.",
+          "Yes, I will messaging later.",
+          "Yes, I will message you later."
+        ],
+        "answer": 2,
+        "feedback": "Will is followed by a base verb."
+      }
+    ]
+  },
+  "moreConversations": []
+}
